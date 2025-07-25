@@ -19,6 +19,8 @@ import {
 } from '@mui/material';
 import { Brightness4, Brightness7, Language, Menu as MenuIcon } from '@mui/icons-material';
 import { useTranslation } from 'react-i18next';
+import CircularText from './CircularText';
+
 
 const Topbar = ({ mode, setMode }) => {
   const { i18n, t } = useTranslation();
@@ -48,7 +50,68 @@ const Topbar = ({ mode, setMode }) => {
   return (
     <AppBar position="fixed" sx={{ zIndex: 1201 }}>
       <Toolbar sx={{ display: 'flex', justifyContent: 'space-between' }}>
-        <Typography variant="h6">Anh Nguyen</Typography>
+
+
+        <Box
+          sx={{
+            display: 'flex',
+            alignItems: 'center',
+            height: '100%',
+          }}
+        >
+          <Box
+            component="a"
+            href="https://anhntqus.github.io/MyCV/"
+            // target="_blank"
+            rel="noopener noreferrer"
+
+            title="Home"
+          >
+            <CircularText
+              text="AHN NGUYEN "
+              spinDuration={20}
+              style={{ width: '100%', height: '100%' }}
+              className="custom-class"
+            />
+          </Box>
+        </Box>
+
+        {/* <Box
+          component="a"
+          href="https://anhntqus.github.io/MyCV/"
+          sx={{
+            display: 'flex',
+            alignItems: 'center',
+            height: '100%',
+            px: 3,
+            textDecoration: 'none',
+            background: 'linear-gradient(90deg, #1976d2 0%, #42a5f5 100%)',
+            color: 'white',
+            fontWeight: 'bold',
+            fontSize: { xs: '1.1rem', md: '1.3rem' },
+            letterSpacing: 1,
+            borderRadius: 2,
+            boxShadow: 'none',
+            transition: 'all 0.25s cubic-bezier(.4,2,.6,1)',
+            cursor: 'pointer',
+            '&:hover': {
+              background: 'linear-gradient(90deg, #42a5f5 0%, #1976d2 100%)',
+              boxShadow: '0 2px 16px 0 rgba(33,150,243,0.10)',
+              color: 'white',
+              transform: 'scale(1.04)',
+              textDecoration: 'none',
+            },
+            '&:active': {
+              transform: 'scale(0.98)',
+              boxShadow: '0 1px 6px 0 rgba(33,150,243,0.18)',
+            },
+          }}
+          title="Trang chủ Anh Nguyen CV"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Anh Nguyen
+        </Box> */}
 
         {isMobile ? (
           <>
