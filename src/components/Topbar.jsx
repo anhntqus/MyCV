@@ -24,7 +24,7 @@ const Topbar = ({ mode, setMode }) => {
   const { i18n, t } = useTranslation();
   const currentLang = i18n.language;
   const theme = useTheme();
-  const isMobile = useMediaQuery(theme.breakpoints.down('md'));
+  const isMobile = useMediaQuery(theme.breakpoints.down('xl'));
   const [drawerOpen, setDrawerOpen] = useState(false);
 
   const handleLangChange = (e) => {
@@ -36,11 +36,12 @@ const Topbar = ({ mode, setMode }) => {
   };
 
   const navItems = [
+    { id: 'contact', label: t('contact') },
     { id: 'education', label: t('education') },
     { id: 'skills', label: t('skills') },
     { id: 'experience', label: t('experience') },
     { id: 'projects', label: t('projects') },
-    { id: 'contact', label: t('contact') },
+    { id: 'connect', label: t('connect') },
     { id: 'demo', label: t('demo') },
   ];
 
@@ -54,7 +55,17 @@ const Topbar = ({ mode, setMode }) => {
             <IconButton color="inherit" onClick={() => setDrawerOpen(true)}>
               <MenuIcon />
             </IconButton>
-            <Drawer anchor="right" open={drawerOpen} onClose={() => setDrawerOpen(false)}>
+            <Drawer
+              anchor="right"
+              open={drawerOpen}
+              onClose={() => setDrawerOpen(false)}
+              PaperProps={{
+                sx: {
+                  mt: { xs: '56px', md: '64px' },
+                  height: { xs: 'calc(100% - 56px)', md: 'calc(100% - 64px)' },
+                },
+              }}
+            >
               <Box sx={{ width: 250, p: 2 }} role="presentation">
                 <List>
                   {navItems.map((item) => (
@@ -70,9 +81,7 @@ const Topbar = ({ mode, setMode }) => {
                 </List>
                 <Divider />
                 <Box sx={{ p: 2 }}>
-                  <Typography variant="body2" sx={{ mb: 1 }}>
-                    {t('language') || 'Language'}
-                  </Typography>
+
                   <Select
                     value={currentLang}
                     onChange={handleLangChange}
@@ -89,6 +98,15 @@ const Topbar = ({ mode, setMode }) => {
                     <MenuItem value="hi">हिन्दी</MenuItem>
                   </Select>
                 </Box>
+                <Divider />
+                <Box sx={{ display: 'flex', justifyContent: 'center', py: 2 }}>
+                  <Tooltip title={t('light_dark_mode') || 'Toggle light/dark mode'}>
+                    <IconButton onClick={toggleColorMode} color="inherit">
+                      {mode === 'dark' ? <Brightness7 /> : <Brightness4 />}
+                    </IconButton>
+                  </Tooltip>
+                </Box>
+
               </Box>
             </Drawer>
           </>

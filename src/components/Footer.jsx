@@ -15,10 +15,11 @@ const Footer = () => {
             ? theme.palette.grey[200]
             : theme.palette.grey[900],
         textAlign: 'center',
+        width: '100%',
+        zIndex: 1300,
         position: 'fixed',
         bottom: 0,
-        width: '100%',
-        zIndex: 1201,
+        left: 0,
       }}
     >
       <Typography variant="body2" color="textSecondary">
@@ -31,6 +32,12 @@ const Footer = () => {
           rel="noopener"
           color="inherit"
           title="My LinkedIn Profile"
+          sx={{
+            transition: 'color 0.3s',
+            '&:hover': {
+              color: 'primary.main',
+            },
+          }}
         >
           <LinkedIn fontSize="large" />
         </Link>
