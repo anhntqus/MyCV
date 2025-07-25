@@ -44,7 +44,12 @@ const Topbar = ({ mode, setMode }) => {
             >
               <MenuItem value="en">English</MenuItem>
               <MenuItem value="vi">Tiếng Việt</MenuItem>
-              <MenuItem value="ja">日本語</MenuItem>
+              <MenuItem value="ja">日本語</MenuItem> {/* Tiếng Nhật */}
+              <MenuItem value="es">Español</MenuItem> {/* Tiếng Bồ Đào Nha */}
+              <MenuItem value="fr">Français</MenuItem> {/* Tiếng Pháp */}
+              <MenuItem value="ko">한국어</MenuItem> {/* Tiếng Hàn */}
+              <MenuItem value="zh">中文 (简体)</MenuItem> {/* Tiếng Trung giản thể */}
+              <MenuItem value="hi">हिन्दी</MenuItem>   {/* Tiếng Hindi - Ấn Độ */}
             </Select>
           </Box>
         </Tooltip>

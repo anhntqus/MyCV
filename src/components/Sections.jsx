@@ -97,86 +97,86 @@ const Sections = () => {
 
       <Section title={t('experience')}>
         <Typography variant="subtitle1" fontWeight="bold">
-          Amazon - Associate in Transportation Operations Management Team
+        {t('section_experience_amazon_2')}
         </Typography>
-        <Typography variant="caption">August 2022 – Present</Typography>
+        <Typography variant="caption">{t('section_experience_amazon_2_detail')}</Typography>
         <List dense>
           <ListItem>
-            <ListItemText primary="Coordinated trailer movements and ensured timely workflows." />
+            <ListItemText primary={t('section_experience_amazon_2_line_1')} />
           </ListItem>
           <ListItem>
-            <ListItemText primary="Managed yard traffic, communication, and dock operations." />
+            <ListItemText primary={t('section_experience_amazon_2_line_2')} />
           </ListItem>
           <ListItem>
-            <ListItemText primary="Operated CMVs efficiently in various logistics operations." />
+            <ListItemText primary={t('section_experience_amazon_2_line_3')} />
           </ListItem>
         </List>
 
         <Typography variant="subtitle1" fontWeight="bold">
-          Amazon - Learning Ambassador
+        {t('section_experience_amazon_1')}
         </Typography>
-        <Typography variant="caption">November 2020 – August 2022</Typography>
+        <Typography variant="caption">{t('section_experience_amazon_1_detail')}</Typography>
         <List dense>
           <ListItem>
-            <ListItemText primary="Trained and mentored new employees in key warehouse tasks." />
+            <ListItemText primary={t('section_experience_amazon_1_line_1')} />
           </ListItem>
           <ListItem>
-            <ListItemText primary="Earned Forklift certification and Learning Ambassador recognition." />
+            <ListItemText primary={t('section_experience_amazon_1_line_2')} />
           </ListItem>
         </List>
 
         <Typography variant="subtitle1" fontWeight="bold">
-          Mankichi Software - Software Engineer
+        {t('section_experience_mankichi_1')}
         </Typography>
-        <Typography variant="caption">July 2010 – March 2017</Typography>
+        <Typography variant="caption">{t('section_experience_mankichi_1_detail')}</Typography>
         <List dense>
           <ListItem>
-            <ListItemText primary="Developed HR and Sales Management software for Japanese firms." />
+            <ListItemText primary={t('section_experience_mankichi_1_line_1')} />
           </ListItem>
           <ListItem>
-            <ListItemText primary="Used Visual Studio, SQL Server, Android Studio in development." />
+            <ListItemText primary={t('section_experience_mankichi_1_line_2')} />
           </ListItem>
           <ListItem>
-            <ListItemText primary="Managed clients and ensured successful project delivery." />
+            <ListItemText primary={t('section_experience_mankichi_1_line_3')} />
           </ListItem>
         </List>
 
         <Typography variant="subtitle1" fontWeight="bold">
-          HQSoft - Software Engineer
+        {t('section_experience_hqsoft_1')}
         </Typography>
-        <Typography variant="caption">May 2007 – July 2010</Typography>
+        <Typography variant="caption">{t('section_experience_hqsoft_1_detail')}</Typography>
         <List dense>
           <ListItem>
-            <ListItemText primary="Built Accounting and Sales software for major clients like NYK Line, Castrol." />
+            <ListItemText primary={t('section_experience_hqsoft_1_line_1')} />
           </ListItem>
           <ListItem>
-            <ListItemText primary="Handled SQL Server integration and deployment." />
+            <ListItemText primary={t('section_experience_hqsoft_1_line_2')} />
           </ListItem>
         </List>
+
       </Section>
 
       <Section title={t('projects')}>
         <List>
           <ListItem>
-            <ListItemText primary="HR & Payroll Software: Delivered for Toyota, Kumon, Kubota, Shiseido, Rohto and others." />
+            <ListItemText primary= {t('section_project_line_1')} />
           </ListItem>
           <ListItem>
-            <ListItemText primary="Accounting System: Built and deployed for NYK Line Vietnam." />
+          <ListItemText primary= {t('section_project_line_2')} />
           </ListItem>
           <ListItem>
-            <ListItemText primary="Sales Management App: Rolled out for Castrol Vietnam operations." />
+          <ListItemText primary= {t('section_project_line_3')} />
           </ListItem>
         </List>
       </Section>
 
       <Section title={t('connect')}>
         <Typography gutterBottom>
-          If you're interested in collaboration or hiring, feel free to reach
-          out!
+        {t('section_connect_line_1')} 
         </Typography>
         <TextField
           id="messageContent"
-          label="Your message"
+          label= {t('section_connect_yourmessage')} 
           multiline
           rows={4}
           fullWidth
@@ -222,13 +222,13 @@ const Sections = () => {
         </Stack>
         <List>
           <ListItem>
-            <ListItemText primary="Building an enterprise-grade HR, Timekeeping, and Payroll management system" />
+            <ListItemText primary= {t('section_demoApp_line_1')} />
           </ListItem>
           <ListItem>
-            <ListItemText primary="Architecture includes modular front-end (React + MUI) and scalable backend API (.NET 8)" />
+          <ListItemText primary= {t('section_demoApp_line_2')} />
           </ListItem>
           <ListItem>
-            <ListItemText primary="Uses Stored Procedures for high-performance database operations" />
+          <ListItemText primary= {t('section_demoApp_line_3')} />
           </ListItem>
         </List>
         <Typography variant="caption" fontStyle="italic">
