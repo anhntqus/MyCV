@@ -65,11 +65,12 @@ const Topbar = ({ mode, setMode }) => {
             // target="_blank"
             rel="noopener noreferrer"
 
-            title="Home"
+            title={t('home')}
           >
             <CircularText
-              text="AHN NGUYEN "
-              spinDuration={20}
+              text=" A N H N G U Y E N "
+              spinDuration={60}
+              onHover="pause"
               style={{ width: '100%', height: '100%' }}
               className="custom-class"
             />
@@ -130,6 +131,15 @@ const Topbar = ({ mode, setMode }) => {
               }}
             >
               <Box sx={{ width: 250, p: 2 }} role="presentation">
+
+                <Box sx={{ display: 'flex', justifyContent: 'center', py: 2 }}>
+                  <Tooltip title={t('light_dark_mode') || 'Toggle light/dark mode'}>
+                    <IconButton onClick={toggleColorMode} color="inherit">
+                      {mode === 'dark' ? <Brightness7 /> : <Brightness4 />}
+                    </IconButton>
+                  </Tooltip>
+                </Box>
+                <Divider />
                 <List>
                   {navItems.map((item) => (
                     <ListItemButton
@@ -161,14 +171,8 @@ const Topbar = ({ mode, setMode }) => {
                     <MenuItem value="hi">हिन्दी</MenuItem>
                   </Select>
                 </Box>
-                <Divider />
-                <Box sx={{ display: 'flex', justifyContent: 'center', py: 2 }}>
-                  <Tooltip title={t('light_dark_mode') || 'Toggle light/dark mode'}>
-                    <IconButton onClick={toggleColorMode} color="inherit">
-                      {mode === 'dark' ? <Brightness7 /> : <Brightness4 />}
-                    </IconButton>
-                  </Tooltip>
-                </Box>
+
+
 
               </Box>
             </Drawer>
