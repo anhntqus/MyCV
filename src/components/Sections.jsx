@@ -13,8 +13,16 @@ import {
 } from '@mui/material';
 import { useTranslation } from 'react-i18next';
 
-const Section = ({ title, children }) => (
-  <Paper sx={{ p: 3, mb: 4 }} elevation={2}>
+const Section = ({ id, title, children }) => (
+  <Paper
+    id={id}
+    sx={{
+      p: 3,
+      mb: 4,
+      scrollMarginTop: { xs: '56px', md: '64px' }, // Đảm bảo không bị Topbar che trên mọi thiết bị
+    }}
+    elevation={2}
+  >
     <Typography
       variant="h5"
       gutterBottom
@@ -30,7 +38,7 @@ const Sections = () => {
   const { t } = useTranslation();
   return (
     <Box>
-      <Section title={t('contact')}>
+      <Section id="contact" title={t('contact')}>
         <List>
           <ListItem>
             <ListItemText
@@ -61,7 +69,7 @@ const Sections = () => {
         </List>
       </Section>
 
-      <Section title={t('education')}>
+      <Section id="education" title={t('education')}>
         <List>
           <ListItem>
             <ListItemText primary={t('section_education_line_1')} />
@@ -78,7 +86,7 @@ const Sections = () => {
         </List>
       </Section>
 
-      <Section title={t('skills')}>
+      <Section id="skills" title={t('skills')}>
         <List>
           <ListItem>
             <ListItemText primary={t('section_skills_line_1')} />
@@ -95,9 +103,9 @@ const Sections = () => {
         </List>
       </Section>
 
-      <Section title={t('experience')}>
+      <Section id="experience" title={t('experience')}>
         <Typography variant="subtitle1" fontWeight="bold">
-        {t('section_experience_amazon_2')}
+          {t('section_experience_amazon_2')}
         </Typography>
         <Typography variant="caption">{t('section_experience_amazon_2_detail')}</Typography>
         <List dense>
@@ -113,7 +121,7 @@ const Sections = () => {
         </List>
 
         <Typography variant="subtitle1" fontWeight="bold">
-        {t('section_experience_amazon_1')}
+          {t('section_experience_amazon_1')}
         </Typography>
         <Typography variant="caption">{t('section_experience_amazon_1_detail')}</Typography>
         <List dense>
@@ -126,7 +134,7 @@ const Sections = () => {
         </List>
 
         <Typography variant="subtitle1" fontWeight="bold">
-        {t('section_experience_mankichi_1')}
+          {t('section_experience_mankichi_1')}
         </Typography>
         <Typography variant="caption">{t('section_experience_mankichi_1_detail')}</Typography>
         <List dense>
@@ -142,7 +150,7 @@ const Sections = () => {
         </List>
 
         <Typography variant="subtitle1" fontWeight="bold">
-        {t('section_experience_hqsoft_1')}
+          {t('section_experience_hqsoft_1')}
         </Typography>
         <Typography variant="caption">{t('section_experience_hqsoft_1_detail')}</Typography>
         <List dense>
@@ -156,27 +164,27 @@ const Sections = () => {
 
       </Section>
 
-      <Section title={t('projects')}>
+      <Section id="projects" title={t('projects')}>
         <List>
           <ListItem>
-            <ListItemText primary= {t('section_project_line_1')} />
+            <ListItemText primary={t('section_project_line_1')} />
           </ListItem>
           <ListItem>
-          <ListItemText primary= {t('section_project_line_2')} />
+            <ListItemText primary={t('section_project_line_2')} />
           </ListItem>
           <ListItem>
-          <ListItemText primary= {t('section_project_line_3')} />
+            <ListItemText primary={t('section_project_line_3')} />
           </ListItem>
         </List>
       </Section>
 
-      <Section title={t('connect')}>
+      <Section id="connect" title={t('connect')}>
         <Typography gutterBottom>
-        {t('section_connect_line_1')} 
+          {t('section_connect_line_1')}
         </Typography>
         <TextField
           id="messageContent"
-          label= {t('section_connect_yourmessage')} 
+          label={t('section_connect_yourmessage')}
           multiline
           rows={4}
           fullWidth
@@ -198,7 +206,7 @@ const Sections = () => {
         </Button>
       </Section>
 
-      <Section title={t('demo')}>
+      <Section id="demo" title={t('demo')}>
         <Stack spacing={2}>
           <Typography>
             <strong> {t('projectName')}:</strong> IWLink - Intelligent Work Link
@@ -222,13 +230,13 @@ const Sections = () => {
         </Stack>
         <List>
           <ListItem>
-            <ListItemText primary= {t('section_demoApp_line_1')} />
+            <ListItemText primary={t('section_demoApp_line_1')} />
           </ListItem>
           <ListItem>
-          <ListItemText primary= {t('section_demoApp_line_2')} />
+            <ListItemText primary={t('section_demoApp_line_2')} />
           </ListItem>
           <ListItem>
-          <ListItemText primary= {t('section_demoApp_line_3')} />
+            <ListItemText primary={t('section_demoApp_line_3')} />
           </ListItem>
         </List>
         <Typography variant="caption" fontStyle="italic">

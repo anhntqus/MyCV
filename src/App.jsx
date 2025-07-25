@@ -1,4 +1,3 @@
-// File: src/App.jsx
 import React, { useState, useMemo } from 'react';
 import {
   ThemeProvider,
