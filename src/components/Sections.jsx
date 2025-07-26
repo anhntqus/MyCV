@@ -13,6 +13,7 @@ import {
   Container,
 } from '@mui/material';
 import { useTranslation } from 'react-i18next';
+import { Send } from '@mui/icons-material';
 
 const Section = ({ id, title, children }) => (
   <Paper
@@ -104,6 +105,7 @@ const Sections = () => {
         </List>
       </Section>
 
+
       <Section id="experience" title={t('experience')}>
         <Typography variant="subtitle1" fontWeight="bold">
           {t('section_experience_amazon_2')}
@@ -193,6 +195,7 @@ const Sections = () => {
           sx={{ mb: 2 }}
         />
         <Button
+          startIcon={<Send />}
           variant="contained"
           onClick={() => {
             const message = document.getElementById('messageContent').value;
