@@ -25,6 +25,10 @@ import { styled } from '@mui/material/styles';
 import { Switch } from '@mui/material';
 // import { MaterialUISwitch } from './MaterialUISwitch';
 import { ConnectWithoutContact, School, Architecture, WorkHistory, Business, Send, Preview } from '@mui/icons-material';
+import TranslateIcon from '@mui/icons-material/Translate';
+import CheckIcon from '@mui/icons-material/Check';
+import { Menu } from '@mui/material';
+import { ListItemIcon } from '@mui/material';
 
 const MaterialUISwitch = styled(Switch)(({ theme }) => ({
   width: 62,
@@ -106,6 +110,15 @@ const Topbar = ({ mode, setMode }) => {
     { id: 'connect', label: t('connect') },
     { id: 'demo', label: t('demo') },
   ];
+
+
+  // Trạng thái menu ngôn ngữ
+  const [langAnchorEl, setLangAnchorEl] = useState(null);
+  const handleLangClick = (event) => setLangAnchorEl(event.currentTarget);
+  const handleLangSelect = (lng) => {
+    i18n.changeLanguage(lng);
+    setLangAnchorEl(null);
+  };
 
   return (
     <AppBar position="fixed" sx={{ zIndex: 1201 }}>
@@ -192,6 +205,7 @@ const Topbar = ({ mode, setMode }) => {
             >
               <Box sx={{ width: 250, p: 2 }} role="presentation">
 
+                {/* Nút chuyển đổi chế độ sáng/tối */}
                 <Box sx={{ display: 'flex', justifyContent: 'center', py: 2 }}>
                   <Tooltip title={t('light_dark_mode') || 'Toggle light/dark mode'}>
                     <IconButton onClick={toggleColorMode} color="inherit">
@@ -199,6 +213,52 @@ const Topbar = ({ mode, setMode }) => {
                     </IconButton>
                   </Tooltip>
                 </Box>
+
+
+                {/* Nút chọn ngôn ngữ */}
+                {/* <Tooltip title={t('language')} arrow>
+                  <IconButton color="inherit" onClick={handleLangClick} sx={{ mr: 1 }}>
+                    <TranslateIcon />
+                  </IconButton>
+                </Tooltip>
+
+                <Menu
+                  anchorEl={langAnchorEl}
+                  open={Boolean(langAnchorEl)}
+                  onClose={() => setLangAnchorEl(null)}
+                >
+                  {[
+                    { code: 'en', label: 'English', short: 'EN' },
+                    { code: 'vi', label: 'Tiếng Việt', short: 'VI' },
+                    { code: 'ja', label: '日本語', short: 'JA' },
+                    { code: 'es', label: 'Español', short: 'ES' },
+                    { code: 'fr', label: 'Français', short: 'FR' },
+                    { code: 'ko', label: '한국어', short: 'KO' },
+                    { code: 'zh', label: '中文 (简体)', short: 'ZH' },
+                    { code: 'hi', label: 'हिन्दी', short: 'HI' },
+                    { code: 'th', label: 'ไทย', short: 'TH' },
+                    { code: 'my', label: 'မြန်မာစာ', short: 'MY' },
+
+
+                  ].map(({ code, label, short }) => (
+                    <MenuItem
+                      key={code}
+                      selected={i18n.language === code}
+                      onClick={() => handleLangSelect(code)}
+                    >
+                      <ListItemIcon>
+                        {i18n.language === code ? (
+                          <CheckIcon fontSize="small" />
+                        ) : (
+                          <span style={{ width: 18 }} />
+                        )}
+                      </ListItemIcon>
+                      <ListItemText primary={`${label} (${short})`} />
+                    </MenuItem>
+                  ))}
+                </Menu> */}
+
+
                 <Divider />
                 <List>
                   {navItems.map((item) => (
@@ -229,6 +289,9 @@ const Topbar = ({ mode, setMode }) => {
                     <MenuItem value="ko">한국어</MenuItem>
                     <MenuItem value="zh">中文 (简体)</MenuItem>
                     <MenuItem value="hi">हिन्दी</MenuItem>
+                    <MenuItem value="th">ไทย</MenuItem>
+                    <MenuItem value="my">မြန်မာစာ</MenuItem>
+
                   </Select>
                 </Box>
 
@@ -408,9 +471,61 @@ const Topbar = ({ mode, setMode }) => {
               </React.Fragment>
             ))}
 
+            {/* Divider */}
+            <Divider
+              orientation="vertical"
+              flexItem
+              sx={{ mx: 0, borderColor: 'rgba(255,255,255,0.3)' }}
+            />
 
 
-            <Tooltip title={t('language') || 'Language'}>
+
+            {/* Nút chọn ngôn ngữ */}
+            <Tooltip title={t('language')} arrow>
+              <IconButton color="inherit" onClick={handleLangClick} sx={{ mr: 1 }}>
+                <TranslateIcon />
+              </IconButton>
+            </Tooltip>
+
+            <Menu
+              anchorEl={langAnchorEl}
+              open={Boolean(langAnchorEl)}
+              onClose={() => setLangAnchorEl(null)}
+            >
+              {[
+                { code: 'en', label: 'English', short: 'EN' },
+                { code: 'vi', label: 'Tiếng Việt', short: 'VI' },
+                { code: 'ja', label: '日本語', short: 'JA' },
+                { code: 'es', label: 'Español', short: 'ES' },
+                { code: 'fr', label: 'Français', short: 'FR' },
+                { code: 'ko', label: '한국어', short: 'KO' },
+                { code: 'zh', label: '中文 (简体)', short: 'ZH' },
+                { code: 'hi', label: 'हिन्दी', short: 'HI' },
+                { code: 'th', label: 'ไทย', short: 'TH' },
+                { code: 'my', label: 'မြန်မာစာ', short: 'MY' },
+
+
+              ].map(({ code, label, short }) => (
+                <MenuItem
+                  key={code}
+                  selected={i18n.language === code}
+                  onClick={() => handleLangSelect(code)}
+                >
+                  <ListItemIcon>
+                    {i18n.language === code ? (
+                      <CheckIcon fontSize="small" />
+                    ) : (
+                      <span style={{ width: 18 }} />
+                    )}
+                  </ListItemIcon>
+                  <ListItemText primary={`${label} (${short})`} />
+                </MenuItem>
+              ))}
+            </Menu>
+
+
+
+            {/* <Tooltip title={t('language') || 'Language'}>
               <Select
                 value={currentLang}
                 onChange={handleLangChange}
@@ -443,10 +558,10 @@ const Topbar = ({ mode, setMode }) => {
                 <MenuItem value="zh">中文 (简体)</MenuItem>
                 <MenuItem value="hi">हिन्दी</MenuItem>
               </Select>
-            </Tooltip>
+            </Tooltip> */}
 
 
-
+            {/* Nút chọn chế độ sáng/tối */}
             <Tooltip title={t('light_dark_mode') || 'Toggle light/dark mode'}>
               <FormControlLabel
                 control={<MaterialUISwitch sx={{ m: 0 }} />}
