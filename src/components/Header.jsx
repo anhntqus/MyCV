@@ -20,12 +20,12 @@ const Header = () => {
     >
       <Box sx={{ display: 'flex', justifyContent: 'center', mb: 2 }}>
         <Avatar
-          src="./Anh.jpg"
+          src="./ntqanh.jpg"
           alt="Anh Nguyen Avatar"
           sx={{
             width: { xs: 80, sm: 120 },
             height: { xs: 80, sm: 120 },
-            border: '4px solid white',
+            border: '1px solid white',
             boxShadow: 3,
           }}
         />
