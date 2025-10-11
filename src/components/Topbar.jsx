@@ -102,13 +102,11 @@ const Topbar = ({ mode, setMode }) => {
   };
 
   const navItems = [
-    { id: 'contact', label: t('contact') },
-    { id: 'education', label: t('education') },
-    { id: 'skills', label: t('skills') },
-    { id: 'experience', label: t('experience') },
-    { id: 'projects', label: t('projects') },
-    { id: 'connect', label: t('connect') },
-    { id: 'demo', label: t('demo') },
+    { id: 'section1', label: t('section1') },
+    { id: 'section2', label: t('section2') },
+    { id: 'section3', label: t('section3') },
+    { id: 'section4', label: t('section4') },
+    { id: 'section5', label: t('section5') },
   ];
 
 
@@ -282,7 +280,7 @@ const Topbar = ({ mode, setMode }) => {
                     size="small"
                   >
                     <MenuItem value="en">English</MenuItem>
-                    <MenuItem value="vi">Tiếng Việt</MenuItem>
+                    {/* <MenuItem value="vi">Tiếng Việt</MenuItem>
                     <MenuItem value="ja">日本語</MenuItem>
                     <MenuItem value="es">Español</MenuItem>
                     <MenuItem value="fr">Français</MenuItem>
@@ -290,7 +288,7 @@ const Topbar = ({ mode, setMode }) => {
                     <MenuItem value="zh">中文 (简体)</MenuItem>
                     <MenuItem value="hi">हिन्दी</MenuItem>
                     <MenuItem value="th">ไทย</MenuItem>
-                    <MenuItem value="my">မြန်မာစာ</MenuItem>
+                    <MenuItem value="my">မြန်မာစာ</MenuItem> */}
 
                   </Select>
                 </Box>
@@ -418,39 +416,29 @@ const Topbar = ({ mode, setMode }) => {
                     },
                   }}
                 >
-                  {item.id === 'contact' && (
-                    <Tooltip title={t('contact') || 'Contact'}>
+                  {item.id === 'section1' && (
+                    <Tooltip title={t('section1') || 'Introduction'}>
                       <ConnectWithoutContact />
                     </Tooltip>
                   )}
-                  {item.id === 'education' && (
-                    <Tooltip title={t('education') || 'Education'}>
-                      <School />
-                    </Tooltip>
-                  )}
-                  {item.id === 'skills' && (
-                    <Tooltip title={t('skills') || 'Skills'}>
+                  {item.id === 'section2' && (
+                    <Tooltip title={t('section2') || 'Technical Skills'}>
                       <Architecture />
                     </Tooltip>
                   )}
-                  {item.id === 'experience' && (
-                    <Tooltip title={t('experience') || 'Experience'}>
+                  {item.id === 'section3' && (
+                    <Tooltip title={t('section3') || 'Professional Experience'}>
                       <WorkHistory />
                     </Tooltip>
                   )}
-                  {item.id === 'projects' && (
-                    <Tooltip title={t('projects') || 'Projects'}>
+                  {item.id === 'section4' && (
+                    <Tooltip title={t('section4') || 'Education'}>
+                      <School />
+                    </Tooltip>
+                  )}
+                  {item.id === 'section5' && (
+                    <Tooltip title={t('section5') || 'Projects'}>
                       <Business />
-                    </Tooltip>
-                  )}
-                  {item.id === 'connect' && (
-                    <Tooltip title={t('connect') || 'Connect'}>
-                      <Send />
-                    </Tooltip>
-                  )}
-                  {item.id === 'demo' && (
-                    <Tooltip title={t('demo') || 'Demo'}>
-                      <Preview />
                     </Tooltip>
                   )}
 
@@ -494,15 +482,15 @@ const Topbar = ({ mode, setMode }) => {
             >
               {[
                 { code: 'en', label: 'English', short: 'EN' },
-                { code: 'vi', label: 'Tiếng Việt', short: 'VI' },
-                { code: 'ja', label: '日本語', short: 'JA' },
-                { code: 'es', label: 'Español', short: 'ES' },
-                { code: 'fr', label: 'Français', short: 'FR' },
-                { code: 'ko', label: '한국어', short: 'KO' },
-                { code: 'zh', label: '中文 (简体)', short: 'ZH' },
-                { code: 'hi', label: 'हिन्दी', short: 'HI' },
-                { code: 'th', label: 'ไทย', short: 'TH' },
-                { code: 'my', label: 'မြန်မာစာ', short: 'MY' },
+                // { code: 'vi', label: 'Tiếng Việt', short: 'VI' },
+                // { code: 'ja', label: '日本語', short: 'JA' },
+                // { code: 'es', label: 'Español', short: 'ES' },
+                // { code: 'fr', label: 'Français', short: 'FR' },
+                // { code: 'ko', label: '한국어', short: 'KO' },
+                // { code: 'zh', label: '中文 (简体)', short: 'ZH' },
+                // { code: 'hi', label: 'हिन्दी', short: 'HI' },
+                // { code: 'th', label: 'ไทย', short: 'TH' },
+                // { code: 'my', label: 'မြန်မာစာ', short: 'MY' },
 
 
               ].map(({ code, label, short }) => (

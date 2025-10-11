@@ -23,6 +23,45 @@ const resources = {
       location: 'Location',
       home: 'Home',
       language: 'Language',
+
+
+
+
+      section1: 'Introduction',
+      section_section1_line_1: 'Hello. I am Anh Nguyen, a highly versatile professional with extensive experience in software architecture and full- stack development.My foundation is built on a decade of delivering enterprise solutions using C#.NET, Java, and SQL.Crucially, I have aggressively transitioned these skills into the modern web domain.My latest project, IWLink, showcases my proficiency in current web standards, utilizing ReactJS for modular, user- friendly front- ends and ASP.NET Core for robust, scalable back - end APIs.I am seeking a challenging role where I can combine my deep foundational knowledge with modern web architecture to build and optimize high - performance applications',
+
+      section2: 'Technical Skills',
+      section_section2_line_1: 'Languages & Frameworks: C#.NET, Java, Python, SQL, JavaScript, HTML, CSS, ReactJS, Material UI.',
+      section_section2_line_2: 'Databases: SQL Server.',
+      section_section2_line_3: 'Tools & Platforms: Visual Studio, VSCode, Cursor, Git, Microsoft Visual SourceSafe.',
+
+      section3: 'Professional Experience',
+      section_section3_line_2: 'Associate in Transportation Operations Management',
+      section_section3_line_3: 'Coordinated and managed high-volume yard and dock operations, demonstrating strong organizational skills and the ability to thrive under pressure.',
+      section_section3_line_4: 'Ensured efficient trailer movements and on-time workflow completion, contributing to improved logistical productivity.',
+      section_section3_line_7: 'Software Engineer',
+      section_section3_line_8: 'Developed and maintained robust HR and Sales Management software, serving major Japanese clients including Toyota, Kumon, and Denso.',
+      section_section3_line_9: 'Spearheaded the full development lifecycle from requirements gathering to deployment, ensuring successful project delivery and client satisfaction.',
+      section_section3_line_10: 'Engineered and optimized database systems using SQL Server for high-performance data operations.',
+      section_section3_line_13: 'Software Engineer',
+      section_section3_line_14: 'Built and deployed mission-critical Accounting and Sales software for enterprise clients, including NYK Line and Castrol.',
+      section_section3_line_15: 'Managed the entire software stack, from back-end development to front-end user interface design, ensuring seamless integration and functionality.',
+
+      section4: 'Education',
+      section_section4_line_1: 'Central Pennsylvania\'s Community College',
+      section_section4_line_2: '• Associate Degree in Web Development & Design (In Progress)',
+      section_section4_line_3: '',
+      section_section4_line_4: 'Industrial University of Ho Chi Minh City',
+      section_section4_line_5: '• Bachelor\'s Degree in Computer Science (2016)',
+      section_section4_line_6: '• Associate Degree in Computer Science (2008)',
+      section_section4_line_7: '• Associate Degree in Software Technology (2005)',
+
+      section5: 'Project',
+      section_section5_line_1: 'HR & Payroll Software: Delivered for Toyota, Kumon, Kubota, Shiseido, Rohto and others.',
+      section_section5_line_2: 'Accounting System: Built and deployed for NYK Line Vietnam.',
+      section_section5_line_3: 'Sales Management App: Rolled out for Castrol Vietnam operations.',
+
+
       section_education_line_1:
         'Associate Degree in Web Development & Design – Central Pennsylvania’s Community College (Present)',
       section_education_line_2:
@@ -97,13 +136,19 @@ const resources = {
       home: 'Trang chủ',
       language: 'Ngôn ngữ',
       section_education_line_1:
-        'Lập Trình & Thiết Kế Web (Cao Đẳng) – Central Pennsylvania’s Community College (Đang học)',
+        'Central Pennsylvania\'s Community College',
       section_education_line_2:
-        'Khoa Học Máy Tính (Đại Học) – Đại Học Công Nghiệp Thành Phố Hồ Chính Minh (2016)',
+        '• Lập Trình & Thiết Kế Web (Cao Đẳng) (Đang học)',
       section_education_line_3:
-        'Khoa Học Máy Tính (Cao Đẳng) – Đại Học Công Nghiệp Thành Phố Hồ Chính Minh (2008)',
+        '',
       section_education_line_4:
-        'Công Nghệ Phần Mềm (Cao Đẳng) – Đại Học Công Nghiệp Thành Phố Hồ Chính Minh (2005)',
+        'Đại Học Công Nghiệp Thành Phố Hồ Chính Minh',
+      section_education_line_5:
+        '• Khoa Học Máy Tính (Đại Học) (2016)',
+      section_education_line_6:
+        '• Khoa Học Máy Tính (Cao Đẳng) (2008)',
+      section_education_line_7:
+        '• Công Nghệ Phần Mềm (Cao Đẳng) (2005)',
       section_skills_line_1:
         'Ngôn ngữ lập trình: SQL, C#.NET, Java, JavaScript, Python, HTML, CSS, Material UI',
       section_skills_line_2:
@@ -112,6 +157,17 @@ const resources = {
         'Khả năng thích ứng: Có thể làm nhiều việc cùng lúc, làm việc tốt dưới áp lực',
       section_skills_line_4:
         'Thực thi: Định hướng chi tiết và theo đuổi kết quả',
+
+      section_section3_line_2: 'Nhân viên quản lý vận hành vận tải',
+      section_section3_line_3: 'Phối hợp và quản lý các hoạt động sân bãi và cầu cảng với khối lượng lớn, thể hiện kỹ năng tổ chức mạnh mẽ và khả năng phát triển dưới áp lực.',
+      section_section3_line_4: 'Đảm bảo di chuyển xe kéo hiệu quả và hoàn thành quy trình làm việc đúng thời hạn, góp phần cải thiện năng suất logistics.',
+      section_section3_line_7: 'Kỹ sư phần mềm',
+      section_section3_line_8: 'Phát triển và duy trì phần mềm quản lý nhân sự và bán hàng mạnh mẽ, phục vụ các khách hàng Nhật Bản lớn bao gồm Toyota, Kumon và Denso.',
+      section_section3_line_9: 'Dẫn đầu toàn bộ vòng đời phát triển từ thu thập yêu cầu đến triển khai, đảm bảo giao dự án thành công và sự hài lòng của khách hàng.',
+      section_section3_line_10: 'Thiết kế và tối ưu hóa hệ thống cơ sở dữ liệu sử dụng SQL Server cho các thao tác dữ liệu hiệu suất cao.',
+      section_section3_line_13: 'Kỹ sư phần mềm',
+      section_section3_line_14: 'Xây dựng và triển khai phần mềm kế toán và bán hàng quan trọng cho các khách hàng doanh nghiệp, bao gồm NYK Line và Castrol.',
+      section_section3_line_15: 'Quản lý toàn bộ ngăn xếp phần mềm, từ phát triển back-end đến thiết kế giao diện người dùng front-end, đảm bảo tích hợp và chức năng liền mạch.',
       section_experience_amazon_2: "Amazon - Nhân viên nhóm quản lý vận hành vận tải",
       section_experience_amazon_2_detail: "Tháng 8 năm 2022 – Hiện tại",
       section_experience_amazon_2_line_1: "Phối hợp các hoạt động di chuyển xe kéo và đảm bảo quy trình làm việc đúng thời hạn.",
@@ -169,13 +225,30 @@ const resources = {
       home: 'ホーム',
       language: '言語',
       section_education_line_1:
-        'ウェブ開発＆デザイン準学士号 – セントラルペンシルバニアコミュニティカレッジ (在学中)',
+        'セントラルペンシルバニアコミュニティカレッジ',
       section_education_line_2:
-        'コンピューターサイエンス学士号 – ホーチミン市工業大学 (2016年)',
+        '• ウェブ開発＆デザイン準学士号 (在学中)',
       section_education_line_3:
-        'コンピューターサイエンス準学士号 – ホーチミン市工業大学 (2008年)',
+        '',
       section_education_line_4:
-        'ソフトウェアテクノロジー準学士号 – ホーチミン市工業大学 (2005年)',
+        'ホーチミン市工業大学',
+      section_education_line_5:
+        '• コンピューターサイエンス学士号 (2016年)',
+      section_education_line_6:
+        '• コンピューターサイエンス準学士号 (2008年)',
+      section_education_line_7:
+        '• ソフトウェアテクノロジー準学士号 (2005年)',
+
+      section_section3_line_2: '輸送業務管理アソシエイト',
+      section_section3_line_3: '大量のヤードとドック業務を調整・管理し、強力な組織スキルとプレッシャーの下での成長能力を実証しました。',
+      section_section3_line_4: '効率的なトレーラー移動とタイムリーなワークフロー完了を確保し、ロジスティクス生産性の向上に貢献しました。',
+      section_section3_line_7: 'ソフトウェアエンジニア',
+      section_section3_line_8: 'トヨタ、公文、デンソーなどの主要日本企業向けに堅牢なHRおよび販売管理ソフトウェアを開発・維持しました。',
+      section_section3_line_9: '要件収集からデプロイメントまでの完全な開発ライフサイクルを主導し、成功したプロジェクト納品と顧客満足を確保しました。',
+      section_section3_line_10: '高性能データ操作のためのSQL Serverを使用したデータベースシステムの設計と最適化を行いました。',
+      section_section3_line_13: 'ソフトウェアエンジニア',
+      section_section3_line_14: 'NYK Line、Castrolなどの企業顧客向けにミッションクリティカルな会計および販売ソフトウェアを構築・展開しました。',
+      section_section3_line_15: 'バックエンド開発からフロントエンドユーザーインターフェース設計まで、ソフトウェアスタック全体を管理し、シームレスな統合と機能を確保しました。',
       section_skills_line_1:
         '言語＆ツール: SQL, C#.NET, Java, Python, HTML, CSS, JavaScript',
       section_skills_line_2:
@@ -240,13 +313,30 @@ const resources = {
       home: 'Inicio',
       language: 'Idioma',
       section_education_line_1:
-        'Grado Asociado en Desarrollo y Diseño Web – Central Pennsylvania’s Community College (Actual)',
+        'Central Pennsylvania\'s Community College',
       section_education_line_2:
-        'Licenciatura en Ciencias de la Computación – Universidad Industrial de la Ciudad Ho Chi Minh (2016)',
+        '• Grado Asociado en Desarrollo y Diseño Web (En Progreso)',
       section_education_line_3:
-        'Grado Asociado en Ciencias de la Computación – Universidad Industrial de la Ciudad Ho Chi Minh (2008)',
+        '',
       section_education_line_4:
-        'Grado Asociado en Tecnología de Software – Universidad Industrial de la Ciudad Ho Chi Minh (2005)',
+        'Universidad Industrial de la Ciudad Ho Chi Minh',
+      section_education_line_5:
+        '• Licenciatura en Ciencias de la Computación (2016)',
+      section_education_line_6:
+        '• Grado Asociado en Ciencias de la Computación (2008)',
+      section_education_line_7:
+        '• Grado Asociado en Tecnología de Software (2005)',
+
+      section_section3_line_2: 'Asociado en Gestión de Operaciones de Transporte',
+      section_section3_line_3: 'Coordiné y gestioné operaciones de patio y muelle de alto volumen, demostrando fuertes habilidades organizacionales y la capacidad de prosperar bajo presión.',
+      section_section3_line_4: 'Aseguré movimientos eficientes de remolques y finalización oportuna de flujos de trabajo, contribuyendo a una productividad logística mejorada.',
+      section_section3_line_7: 'Ingeniero de Software',
+      section_section3_line_8: 'Desarrollé y mantuve software robusto de gestión de RRHH y Ventas, sirviendo a clientes japoneses importantes incluyendo Toyota, Kumon y Denso.',
+      section_section3_line_9: 'Lideré el ciclo de vida completo de desarrollo desde la recopilación de requisitos hasta el despliegue, asegurando entrega exitosa de proyectos y satisfacción del cliente.',
+      section_section3_line_10: 'Diseñé y optimicé sistemas de base de datos usando SQL Server para operaciones de datos de alto rendimiento.',
+      section_section3_line_13: 'Ingeniero de Software',
+      section_section3_line_14: 'Construí y desplegué software crítico de Contabilidad y Ventas para clientes empresariales, incluyendo NYK Line y Castrol.',
+      section_section3_line_15: 'Gestioné toda la pila de software, desde el desarrollo back-end hasta el diseño de interfaz de usuario front-end, asegurando integración perfecta y funcionalidad.',
       section_skills_line_1:
         'Lenguajes y Herramientas: SQL, C#.NET, Java, Python, HTML, CSS, JavaScript',
       section_skills_line_2:
@@ -311,13 +401,30 @@ const resources = {
       home: 'Accueil',
       language: 'Langue',
       section_education_line_1:
-        'Diplôme d\'associé en développement et conception web – Central Pennsylvania’s Community College (Actuel)',
+        'Central Pennsylvania\'s Community College',
       section_education_line_2:
-        'Licence en informatique – Université Industrielle de Hô Chi Minh-Ville (2016)',
+        '• Diplôme d\'associé en développement et conception web (En cours)',
       section_education_line_3:
-        'Diplôme d\'associé en informatique – Université Industrielle de Hô Chi Minh-Ville (2008)',
+        '',
       section_education_line_4:
-        'Diplôme d\'associé en technologie logicielle – Université Industrielle de Hô Chi Minh-Ville (2005)',
+        'Université Industrielle de Hô Chi Minh-Ville',
+      section_education_line_5:
+        '• Licence en informatique (2016)',
+      section_education_line_6:
+        '• Diplôme d\'associé en informatique (2008)',
+      section_education_line_7:
+        '• Diplôme d\'associé en technologie logicielle (2005)',
+
+      section_section3_line_2: 'Associé en gestion des opérations de transport',
+      section_section3_line_3: 'Coordonné et géré les opérations de cour et de quai à haut volume, démontrant de solides compétences organisationnelles et la capacité de prospérer sous pression.',
+      section_section3_line_4: 'Assuré des mouvements de remorques efficaces et l\'achèvement en temps opportun des flux de travail, contribuant à une productivité logistique améliorée.',
+      section_section3_line_7: 'Ingénieur Logiciel',
+      section_section3_line_8: 'Développé et maintenu un logiciel robuste de gestion RH et des ventes, servant des clients japonais majeurs incluant Toyota, Kumon et Denso.',
+      section_section3_line_9: 'Dirigé le cycle de vie complet de développement de la collecte des exigences au déploiement, assurant une livraison de projet réussie et la satisfaction client.',
+      section_section3_line_10: 'Conçu et optimisé des systèmes de base de données utilisant SQL Server pour des opérations de données haute performance.',
+      section_section3_line_13: 'Ingénieur Logiciel',
+      section_section3_line_14: 'Construit et déployé un logiciel critique de comptabilité et de ventes pour des clients d\'entreprise, incluant NYK Line et Castrol.',
+      section_section3_line_15: 'Géré toute la pile logicielle, du développement back-end à la conception d\'interface utilisateur front-end, assurant une intégration transparente et une fonctionnalité.',
       section_skills_line_1:
         'Langages et Outils: SQL, C#.NET, Java, Python, HTML, CSS, JavaScript',
       section_skills_line_2:
@@ -383,13 +490,30 @@ const resources = {
       home: '홈',
       language: '언어',
       section_education_line_1:
-        '웹 개발 및 디자인 준학사 학위 – Central Pennsylvania Community College (재학 중)',
+        'Central Pennsylvania Community College',
       section_education_line_2:
-        '컴퓨터 과학 학사 학위 – 호치민 시 산업 대학교 (2016년)',
+        '• 웹 개발 및 디자인 준학사 학위 (재학 중)',
       section_education_line_3:
-        '컴퓨터 과학 준학사 학위 – 호치민 시 산업 대학교 (2008년)',
+        '',
       section_education_line_4:
-        '소프트웨어 기술 준학사 학위 – 호치민 시 산업 대학교 (2005년)',
+        '호치민 시 산업 대학교',
+      section_education_line_5:
+        '• 컴퓨터 과학 학사 학위 (2016년)',
+      section_education_line_6:
+        '• 컴퓨터 과학 준학사 학위 (2008년)',
+      section_education_line_7:
+        '• 소프트웨어 기술 준학사 학위 (2005년)',
+
+      section_section3_line_2: '운송 운영 관리 어소시에이트',
+      section_section3_line_3: '대용량 야드 및 도크 운영을 조율하고 관리하여 강력한 조직 기술과 압박감 속에서도 성장할 수 있는 능력을 입증했습니다.',
+      section_section3_line_4: '효율적인 트레일러 이동과 적시 워크플로우 완료를 보장하여 개선된 물류 생산성에 기여했습니다.',
+      section_section3_line_7: '소프트웨어 엔지니어',
+      section_section3_line_8: 'Toyota, Kumon, Denso를 포함한 주요 일본 고객을 위해 견고한 HR 및 판매 관리 소프트웨어를 개발하고 유지했습니다.',
+      section_section3_line_9: '요구사항 수집부터 배포까지 전체 개발 라이프사이클을 주도하여 성공적인 프로젝트 납품과 고객 만족을 보장했습니다.',
+      section_section3_line_10: '고성능 데이터 작업을 위해 SQL Server를 사용한 데이터베이스 시스템을 설계하고 최적화했습니다.',
+      section_section3_line_13: '소프트웨어 엔지니어',
+      section_section3_line_14: 'NYK Line, Castrol을 포함한 기업 고객을 위해 미션 크리티컬한 회계 및 판매 소프트웨어를 구축하고 배포했습니다.',
+      section_section3_line_15: '백엔드 개발부터 프론트엔드 사용자 인터페이스 설계까지 전체 소프트웨어 스택을 관리하여 원활한 통합과 기능을 보장했습니다.',
       section_skills_line_1:
         '언어 및 도구: SQL, C#.NET, Java, Python, HTML, CSS, JavaScript',
       section_skills_line_2:
@@ -455,13 +579,30 @@ const resources = {
       home: '首页',
       language: '语言',
       section_education_line_1:
-        '网页开发与设计副学士学位 – 宾夕法尼亚中部社区学院 (在读)',
+        '宾夕法尼亚中部社区学院',
       section_education_line_2:
-        '计算机科学学士学位 – 胡志明市工业大学 (2016年)',
+        '• 网页开发与设计副学士学位 (在读)',
       section_education_line_3:
-        '计算机科学副学士学位 – 胡志明市工业大学 (2008年)',
+        '',
       section_education_line_4:
-        '软件技术副学士学位 – 胡志明市工业大学 (2005年)',
+        '胡志明市工业大学',
+      section_education_line_5:
+        '• 计算机科学学士学位 (2016年)',
+      section_education_line_6:
+        '• 计算机科学副学士学位 (2008年)',
+      section_education_line_7:
+        '• 软件技术副学士学位 (2005年)',
+
+      section_section3_line_2: '运输运营管理助理',
+      section_section3_line_3: '协调和管理高容量的堆场和码头运营，展示了强大的组织技能和在压力下成长的能力。',
+      section_section3_line_4: '确保高效的拖车移动和及时的工作流程完成，为改善物流生产力做出贡献。',
+      section_section3_line_7: '软件工程师',
+      section_section3_line_8: '开发并维护强大的人力资源和销售管理软件，为包括丰田、公文和电装在内的主要日本客户提供服务。',
+      section_section3_line_9: '从需求收集到部署的整个开发生命周期，确保成功的项目交付和客户满意度。',
+      section_section3_line_10: '使用SQL Server设计和优化数据库系统，用于高性能数据操作。',
+      section_section3_line_13: '软件工程师',
+      section_section3_line_14: '为企业客户（包括NYK Line和Castrol）构建和部署关键任务会计和销售软件。',
+      section_section3_line_15: '管理整个软件堆栈，从后端开发到前端用户界面设计，确保无缝集成和功能。',
       section_skills_line_1:
         '语言和工具: SQL, C#.NET, Java, Python, HTML, CSS, JavaScript',
       section_skills_line_2:
@@ -527,13 +668,30 @@ const resources = {
       home: 'होम',
       language: 'भाषा',
       section_education_line_1:
-        'वेब डेवलपमेंट और डिज़ाइन में एसोसिएट डिग्री – सेंट्रल पेंसिल्वेनिया कम्युनिटी कॉलेज (वर्तमान)',
+        'सेंट्रल पेंसिल्वेनिया कम्युनिटी कॉलेज',
       section_education_line_2:
-        'कंप्यूटर विज्ञान में स्नातक की डिग्री – हो ची मिन्ह सिटी औद्योगिक विश्वविद्यालय (2016)',
+        '• वेब डेवलपमेंट और डिज़ाइन में एसोसिएट डिग्री (प्रगति में)',
       section_education_line_3:
-        'कंप्यूटर विज्ञान में एसोसिएट डिग्री – हो ची मिन्ह सिटी औद्योगिक विश्वविद्यालय (2008)',
+        '',
       section_education_line_4:
-        'सॉफ्टवेयर टेक्नोलॉजी में एसोसिएट डिग्री – हो ची मिन्ह सिटी औद्योगिक विश्वविद्यालय (2005)',
+        'हो ची मिन्ह सिटी औद्योगिक विश्वविद्यालय',
+      section_education_line_5:
+        '• कंप्यूटर विज्ञान में स्नातक की डिग्री (2016)',
+      section_education_line_6:
+        '• कंप्यूटर विज्ञान में एसोसिएट डिग्री (2008)',
+      section_education_line_7:
+        '• सॉफ्टवेयर टेक्नोलॉजी में एसोसिएट डिग्री (2005)',
+
+      section_section3_line_2: 'परिवहन संचालन प्रबंधन में एसोसिएट',
+      section_section3_line_3: 'उच्च मात्रा वाले यार्ड और डॉक संचालन का समन्वय और प्रबंधन किया, मजबूत संगठनात्मक कौशल और दबाव में पनपने की क्षमता का प्रदर्शन किया।',
+      section_section3_line_4: 'कुशल ट्रेलर आंदोलनों और समय पर वर्कफ़्लो पूरा होने को सुनिश्चित किया, बेहतर लॉजिस्टिक्स उत्पादकता में योगदान दिया।',
+      section_section3_line_7: 'सॉफ्टवेयर इंजीनियर',
+      section_section3_line_8: 'टोयोटा, कुमोन और डेन्सो सहित प्रमुख जापानी ग्राहकों की सेवा करते हुए मजबूत HR और बिक्री प्रबंधन सॉफ्टवेयर विकसित और बनाए रखा।',
+      section_section3_line_9: 'आवश्यकताओं के संग्रह से लेकर तैनाती तक पूरे विकास जीवनचक्र का नेतृत्व किया, सफल परियोजना वितरण और ग्राहक संतुष्टि सुनिश्चित की।',
+      section_section3_line_10: 'उच्च-प्रदर्शन डेटा संचालन के लिए SQL Server का उपयोग करके डेटाबेस सिस्टम को डिज़ाइन और अनुकूलित किया।',
+      section_section3_line_13: 'सॉफ्टवेयर इंजीनियर',
+      section_section3_line_14: 'NYK Line और Castrol सहित उद्यम ग्राहकों के लिए मिशन-क्रिटिकल अकाउंटिंग और बिक्री सॉफ्टवेयर बनाया और तैनात किया।',
+      section_section3_line_15: 'बैक-एंड विकास से लेकर फ्रंट-एंड यूजर इंटरफेस डिज़ाइन तक पूरे सॉफ्टवेयर स्टैक का प्रबंधन किया, निर्बाध एकीकरण और कार्यक्षमता सुनिश्चित की।',
       section_skills_line_1:
         'भाषाएँ और उपकरण: SQL, C#.NET, Java, Python, HTML, CSS, JavaScript',
       section_skills_line_2:
