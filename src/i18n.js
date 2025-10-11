@@ -28,7 +28,7 @@ const resources = {
 
 
       section1: 'Introduction',
-      section_section1_line_1: 'Hello. I am Anh Nguyen, a highly versatile professional with extensive experience in software architecture and full- stack development.My foundation is built on a decade of delivering enterprise solutions using C#.NET, Java, and SQL.Crucially, I have aggressively transitioned these skills into the modern web domain.My latest project, IWLink, showcases my proficiency in current web standards, utilizing ReactJS for modular, user- friendly front- ends and ASP.NET Core for robust, scalable back - end APIs.I am seeking a challenging role where I can combine my deep foundational knowledge with modern web architecture to build and optimize high - performance applications',
+      section_section1_line_1: 'Hello. My name is Anh Nguyen. I have a foundational background of over a decade in developing enterprise software solutions, primarily using C#.NET, Java, and SQL, which has helped me build a solid system architecture mindset. I am currently focused on expanding my expertise into the modern web development landscape. Through my personal project, IWLink, I have gained considerable proficiency in building user interfaces with ReactJS and developing robust APIs with ASP.NET Core. I am eager for the opportunity to apply this combination of foundational knowledge and updated web skills toward developing stable and highly scalable applications.',
 
       section2: 'Technical Skills',
       section_section2_line_1: 'Languages & Frameworks: C#.NET, Java, Python, SQL, JavaScript, HTML, CSS, ReactJS, Material UI.',
