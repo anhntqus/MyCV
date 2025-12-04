@@ -364,7 +364,15 @@ const ProjectItem = ({
                 fontSize: '0.75rem',
                 height: 24,
                 textDecoration: 'none',
-                '&:hover': { textDecoration: 'none' }
+                cursor: 'pointer',
+                transition: 'all 0.2s ease-in-out',
+                '&:hover': {
+                  textDecoration: 'none',
+                  backgroundColor: 'secondary.main',
+                  color: 'white',
+                  transform: 'scale(1.05)',
+                  boxShadow: 2
+                }
               }}
             />
           )}
@@ -488,7 +496,7 @@ const Sections = () => {
       projectName: "IWLink"
     },
     {
-      title: "EIMS - Employee Information Management System",
+      title: "EIMS - Employee Information Management System (anhntq.io)",
       type: "Web App",
       status: "In Development",
       description: "Coursework project (WEB 268 at HACC) focusing on the development of a modern employee data management system.",
@@ -496,7 +504,7 @@ const Sections = () => {
         "Demonstrated proficiency in full-stack web development principles and responsive design."
       ],
       technologies: ["ReactJS", "Material UI", "ASP.NET Core Web API", "SQL Server"],
-      demoUrl: null,
+      demoUrl: "https://anhntq.me/",
       projectName: "EIMS"
     },
     {
@@ -593,7 +601,7 @@ const Sections = () => {
       title: "Shizuka Assistant",
       type: "Desktop",
       status: "Personal Project",
-      description: "Personal project (WEB 143) focused on building a foundational voice-controlled desktop assistant to explore practical applications of Python libraries.",
+      description: "Personal project focused on building a foundational voice-controlled desktop assistant to explore practical applications of Python libraries.",
       achievements: [
         "Utilized speech_recognition for voice command input and pyttsx3 for text-to-speech output, demonstrating competence in basic human-computer interaction (HCI).",
         "Integrated webbrowser library for automating and streamlining common online tasks via voice command."
@@ -697,11 +705,11 @@ const Sections = () => {
             year="2016"
           />
 
-          <EducationItem
+          {/* <EducationItem
             institution="Industrial University of Ho Chi Minh City"
             degree="Associate Degree in Computer Science"
             year="2008"
-          />
+          /> */}
 
           <EducationItem
             institution="Industrial University of Ho Chi Minh City"
@@ -732,226 +740,6 @@ const Sections = () => {
         </Box>
       </Section>
 
-      {/*Connect*/}
-      {/* <Section id="section6" title={t('section6')}>
-        <List>
-          <ListItem>
-            <ListItemText primary={t('section_section6_line_1')} />
-          </ListItem>
-        </List>
-      </Section> */}
-
-
-
-
-      {/* 
-      <Section id="contact" title={t('contact')}>
-        <List>
-          <ListItem>
-            <ListItemText
-              primary={
-                <>
-                  <strong>LinkedIn:</strong>{' '}
-                  <Link
-                    href="https://www.linkedin.com/in/anh-ntq/"
-                    target="_blank"
-                    rel="noopener"
-                  >
-                    linkedin.com/in/anh-ntq
-                  </Link>
-                </>
-              }
-            />
-          </ListItem>
-
-          <ListItem>
-            <ListItemText
-              primary={
-                <>
-                  <strong>{t('location')}:</strong> Harrisburg, PA
-                </>
-              }
-            />
-          </ListItem>
-        </List>
-      </Section>
-
-      <Section id="education" title={t('education')}>
-        <List>
-          <ListItem>
-            <ListItemText primary={t('section_education_line_1')} />
-          </ListItem>
-          <ListItem>
-            <ListItemText primary={t('section_education_line_2')} />
-          </ListItem>
-          <ListItem>
-            <ListItemText primary={t('section_education_line_3')} />
-          </ListItem>
-          <ListItem>
-            <ListItemText primary={t('section_education_line_4')} />
-          </ListItem>
-        </List>
-      </Section>
-
-      <Section id="skills" title={t('skills')}>
-        <List>
-          <ListItem>
-            <ListItemText primary={t('section_skills_line_1')} />
-          </ListItem>
-          <ListItem>
-            <ListItemText primary={t('section_skills_line_2')} />
-          </ListItem>
-          <ListItem>
-            <ListItemText primary={t('section_skills_line_3')} />
-          </ListItem>
-          <ListItem>
-            <ListItemText primary={t('section_skills_line_4')} />
-          </ListItem>
-        </List>
-      </Section>
-
-
-      <Section id="experience" title={t('experience')}>
-        <Typography variant="subtitle1" fontWeight="bold">
-          {t('section_experience_amazon_2')}
-        </Typography>
-        <Typography variant="caption">{t('section_experience_amazon_2_detail')}</Typography>
-        <List dense>
-          <ListItem>
-            <ListItemText primary={t('section_experience_amazon_2_line_1')} />
-          </ListItem>
-          <ListItem>
-            <ListItemText primary={t('section_experience_amazon_2_line_2')} />
-          </ListItem>
-          <ListItem>
-            <ListItemText primary={t('section_experience_amazon_2_line_3')} />
-          </ListItem>
-        </List>
-
-        <Typography variant="subtitle1" fontWeight="bold">
-          {t('section_experience_amazon_1')}
-        </Typography>
-        <Typography variant="caption">{t('section_experience_amazon_1_detail')}</Typography>
-        <List dense>
-          <ListItem>
-            <ListItemText primary={t('section_experience_amazon_1_line_1')} />
-          </ListItem>
-          <ListItem>
-            <ListItemText primary={t('section_experience_amazon_1_line_2')} />
-          </ListItem>
-        </List>
-
-        <Typography variant="subtitle1" fontWeight="bold">
-          {t('section_experience_mankichi_1')}
-        </Typography>
-        <Typography variant="caption">{t('section_experience_mankichi_1_detail')}</Typography>
-        <List dense>
-          <ListItem>
-            <ListItemText primary={t('section_experience_mankichi_1_line_1')} />
-          </ListItem>
-          <ListItem>
-            <ListItemText primary={t('section_experience_mankichi_1_line_2')} />
-          </ListItem>
-          <ListItem>
-            <ListItemText primary={t('section_experience_mankichi_1_line_3')} />
-          </ListItem>
-        </List>
-
-        <Typography variant="subtitle1" fontWeight="bold">
-          {t('section_experience_hqsoft_1')}
-        </Typography>
-        <Typography variant="caption">{t('section_experience_hqsoft_1_detail')}</Typography>
-        <List dense>
-          <ListItem>
-            <ListItemText primary={t('section_experience_hqsoft_1_line_1')} />
-          </ListItem>
-          <ListItem>
-            <ListItemText primary={t('section_experience_hqsoft_1_line_2')} />
-          </ListItem>
-        </List>
-
-      </Section>
-
-      <Section id="projects" title={t('projects')}>
-        <List>
-          <ListItem>
-            <ListItemText primary={t('section_project_line_1')} />
-          </ListItem>
-          <ListItem>
-            <ListItemText primary={t('section_project_line_2')} />
-          </ListItem>
-          <ListItem>
-            <ListItemText primary={t('section_project_line_3')} />
-          </ListItem>
-        </List>
-      </Section>
-
-      <Section id="connect" title={t('connect')}>
-        <Typography gutterBottom>
-          {t('section_connect_line_1')}
-        </Typography>
-        <TextField
-          id="messageContent"
-          label={t('section_connect_yourmessage')}
-          multiline
-          rows={4}
-          fullWidth
-          variant="outlined"
-          sx={{ mb: 2 }}
-        />
-        <Button
-          startIcon={<Send />}
-          variant="contained"
-          onClick={() => {
-            const message = document.getElementById('messageContent').value;
-            const subject = 'Message from your CV website';
-            const mailtoLink = `mailto:anhntq.us@gmail.com?subject=${encodeURIComponent(
-              subject
-            )}&body=${encodeURIComponent(message)}`;
-            window.location.href = mailtoLink;
-          }}
-        >
-          {t('sendEmail')}
-        </Button>
-      </Section>
-
-      <Section id="demo" title={t('demo')}>
-        <Stack spacing={2}>
-          <Typography>
-            <strong> {t('projectName')}:</strong> IWLink - Intelligent Work Link
-          </Typography>
-
-          <Typography>
-            <strong>{t('link')}:</strong>{' '}
-            <Link
-              href="https://anhntqus.github.io/IWLink/"
-              target="_blank"
-              rel="noopener"
-            >
-              https://anhntqus.github.io/IWLink/
-            </Link>
-          </Typography>
-
-          <Typography>
-            <strong>{t('technologies')}:</strong> ReactJS + Material UI
-            (Frontend), ASP.NET Core Web API + SQL Server (Backend)
-          </Typography>
-        </Stack>
-        <List>
-          <ListItem>
-            <ListItemText primary={t('section_demoApp_line_1')} />
-          </ListItem>
-          <ListItem>
-            <ListItemText primary={t('section_demoApp_line_2')} />
-          </ListItem>
-          <ListItem>
-            <ListItemText primary={t('section_demoApp_line_3')} />
-          </ListItem>
-        </List>
-        <Typography variant="caption" fontStyle="italic">
-          {t('note')}
-        </Typography>
-      </Section> */}
 
 
     </Box>

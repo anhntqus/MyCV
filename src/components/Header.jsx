@@ -18,6 +18,7 @@ const Header = () => {
         color: 'white',
       }}
     >
+      {/* Anh Avatar */}
       <Box sx={{ display: 'flex', justifyContent: 'center', mb: 2 }}>
         <Avatar
           src="./ntqanh.jpg"

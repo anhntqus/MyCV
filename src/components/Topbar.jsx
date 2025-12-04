@@ -280,6 +280,7 @@ const Topbar = ({ mode, setMode }) => {
                     size="small"
                   >
                     <MenuItem value="en">English</MenuItem>
+                    {/* <MenuItem value="vi">Tiếng Việt</MenuItem> */}
                     {/* <MenuItem value="vi">Tiếng Việt</MenuItem>
                     <MenuItem value="ja">日本語</MenuItem>
                     <MenuItem value="es">Español</MenuItem>
